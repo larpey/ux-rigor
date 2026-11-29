@@ -1,5 +1,7 @@
 # ux-rigor
 
+> **Superseded by EZ Design.** ux-rigor is no longer developed. Its approach lives on in EZ Design, a larger successor with a build workflow and checks. A link will be added here when EZ Design is public. This repo stays up for reference.
+
 **A research-backed UI/UX rulebook, as a Claude Code skill.** It makes Claude design and build interfaces the way a senior product designer would reason about them — starting from the user's job, ranking by hierarchy, handling every state, and clearing accessibility gates — with every rule cited to a primary source.
 
 It is built for the UI most design guidance ignores: **dense operator and enterprise data apps** — data tables, forms, dashboards, admin panels, back-office and internal tools — where the screen is used all day by keyboard-heavy power users and a wrong number has real consequences.
